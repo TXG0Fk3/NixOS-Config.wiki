@@ -67,7 +67,7 @@ volumes = [
   "${cfg.storagePath}:${cfg.storagePath}"
 ];
 ```
-Note que eu não defini `/downloads` e só espelhei o `storagePath` que é passado pelo `mkOption`, isso nós obriga a mudar o caminho padrão para downloads de `/downloads` para o que foi passado por meio da WebUI, assim evitando erros. `Tools > Options > Downloads > Default Save Path`
+Note que eu não defini `/downloads` e só espelhei o `storagePath` que é passado pelo `mkOption`, isso nós obriga a mudar o caminho padrão para downloads de `/downloads` pelo que foi passado no `storagePath` por meio da WebUI, assim evitando erros. `Tools > Options > Downloads > Default Save Path`
 
 Mas aí você me pergunta: "Por que espelhar no lugar de usar `${cfg.storagePath}:/Downloads`?".
 
