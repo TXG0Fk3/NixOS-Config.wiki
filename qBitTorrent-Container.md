@@ -1,5 +1,3 @@
-# qBitTorrent Container
-
 Este documento explica como utilizar o qBitTorrent via docker/podman no NixOS utilizando o seguinte [módulo](https://github.com/TXG0Fk3/NixOS-Config/blob/main/system/modules/containers/qbittorrent.nix), então tenha o bom senso de acompanhar o código enquanto faz leitura dessa wiki.
 
 ---
