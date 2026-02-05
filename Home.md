@@ -1,5 +1,5 @@
 ## Welcome to my NixOS-Config wiki!
-Here I will document what I find important to facilitate my future use.
+Vou documentar aqui qualquer coisa que eu ache útil e não posso esquecer.
 
 ### System
 * Hosts
