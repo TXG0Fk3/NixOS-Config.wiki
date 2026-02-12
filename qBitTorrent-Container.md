@@ -31,13 +31,14 @@ As descrições são boas o suficiente para eu ter que explicar.
 
 Essa parte garante que os diretórios a serem usados pelo container existam e com as permissões corretas:
 ```nix
-config = mkIf cfg.enable {
-  systemd.tmpfiles.rules = (map (subDir: 
-    "d /var/lib/containers/qbittorrent${subDir} 0755 ${cfg.user} users -"
-  ) [ "" "/config" ]) ++ [
+systemd.tmpfiles.rules =
+  (map (subDir: "d /var/lib/containers/qbittorrent${subDir} 0755 ${cfg.user} users -") [
+    ""
+    "/config"
+  ])
+  ++ [
     "d ${cfg.storagePath} 0775 ${cfg.user} users -"
   ];
-...
 ```
 
 ---
