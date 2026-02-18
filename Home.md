@@ -8,4 +8,4 @@ Vou documentar aqui qualquer coisa que eu ache útil e não posso esquecer.
   * Phoenix
 * Modules
   * Containers
-    * [qBitTorrent](https://github.com/TXG0Fk3/NixOS-Config/wiki/qBitTorrent-Container)
+    * [qBitTorrent](qBitTorrent-Container)
